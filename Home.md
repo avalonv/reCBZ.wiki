@@ -1,5 +1,3 @@
-Welcome to the reCBZ wiki!
-
 # Main options
 
 ## Modes
