@@ -1,3 +1,5 @@
+for all options, use **--help**, or check the wiki
+
 # Main options
 
 ## Modes
