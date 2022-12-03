@@ -28,7 +28,12 @@
 
 # Archive
 
-### Output/Book format
+### Ebook profile
+**--profile**, **-p**  *PROF*
+<ul>See <a href='https://github.com/avalonv/reCBZ/wiki/Book-Profiles'>Book Profiles</a>. This is the recommended way of creating fixed-layout EPUBs, which you most likely want.</ul> 
+<ul>This will influence <b>--size</b>, and implies <b>--epub</b>. This can be overridden by explicitly setting <b>--cbz</b>.</ul>
+
+### Output format
 
 **--epub**  
 <ul>Save archive as EPUB.</ul>
@@ -73,15 +78,13 @@ default: don't rescale
 
 <ul>Add <b>--nodown</b> to disable downscaling, so images can only be upscaled (as long as they're less than value).</ul>
 
-<ul>1440x1920 (3:4) is more than suitable for 6"/7" e-Reader screens. For smaller devices, setting this to 150% of your screen's resolution is usually the best compromise between quality and file size, still allowing you to zoom-in to read the lore critical thoughts of that moe character.</ul>
-
 <ul><b>Note:</b> this isn't magic. Please don't upscale a low quality source to upload to manga sites and claim yours is higher quality, because it isn't, and it will annoy people.</ul>
 
 **--bw**  
 <ul>Convert images to grayscale. Useful for e-Paper screens, reducing file size by another 10% to 20%. Provides no benefit to comics which only have a few coloured pages (manga).</ul>
 
 **--color**
-<ul>Don't automatically convert images to grayscale when using --profile.</ul>
+<ul>Don't automatically convert images to grayscale when using <b>--profile</b>.</ul>
 
 # Other
 
