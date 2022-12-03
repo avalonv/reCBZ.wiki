@@ -28,7 +28,7 @@
 
 # Archive
 
-### Book format
+### Output/Book format
 
 **--epub**  
 <ul>Save archive as EPUB.</ul>
