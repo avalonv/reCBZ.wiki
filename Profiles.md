@@ -19,7 +19,7 @@ Kobo devices support CBZ, so that's the default format. Use `--epub` to create a
 ## Kindle
 Kindle devices are much more restrictive with ebook formats, so EPUB is the default. Use `--cbz` to force CBZ.
 
-Note that Amazon uses a bullshit proprietary format internally, so you can't directly sideload your comics, you need to use the ["Send to Kindle" service](https://www.amazon.com/sendtokindle).
+Also, Amazon uses a bullshit proprietary format internally, so you can't directly sideload your comics, you need to use the ["Send to Kindle" service](https://www.amazon.com/sendtokindle).
 
 ### Models:
 
@@ -34,6 +34,8 @@ Note that Amazon uses a bullshit proprietary format internally, so you can't dir
 - **KOA** - Kindle Oasis
 
 - **KVO** - Kindle Voyage
+
+Kindle model numbers can be a bit cryptic, please refer to this helpful [article](https://www.androidauthority.com/which-kindle-model-do-i-have-1073996/) if you can't figure out which model you have.
 
 If your device isn't listed here feel free to create an issue!
 
