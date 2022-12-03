@@ -30,7 +30,7 @@
 
 ### Ebook profile
 **--profile**, **-p**  *PROF*
-<ul>See <a href='https://github.com/avalonv/reCBZ/wiki/Book-Profiles'>Book Profiles</a>. This is the recommended way of creating fixed-layout EPUBs, which you most likely want.</ul> 
+<ul>See <a href='https://github.com/avalonv/reCBZ/wiki/Ebook-Profiles'>Ebook Profiles</a>. This is the recommended way of creating fixed-layout EPUBs, which you most likely want.</ul> 
 <ul>This will influence <b>--size</b>, and implies <b>--epub</b>. This can be overridden by explicitly setting <b>--cbz</b>.</ul>
 
 ### Output format
