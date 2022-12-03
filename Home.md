@@ -108,7 +108,7 @@ default: Core count - 1 (close to 100% utilization)
 <ul>No progress messages.</ul>
 
 **--config**  
-<ul>Print current settings</ul>
+<ul>Print current settings and exit.</ul>
 
 **--version**  
 <ul>Print current version and exit.</ul>
