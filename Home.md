@@ -42,7 +42,7 @@
 <ul>Save archive as ZIP.</ul>
  
 **--cbz**  
-<ul>Save archive as CBZ. This is the default.</ul>
+<ul>Save archive as CBZ. This is the default unless <b>--profile</b> is used.</ul>
 
 ~~**--unpack**~~ (TODO/Unimplemented)  
 <ul>Extract archive contents to a folder</ul>
