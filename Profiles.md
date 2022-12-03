@@ -1,4 +1,4 @@
-Using profiles ensures EPUBs have a fixed layout and can fill the entire screen (no white bars).
+Using device profiles ensures EPUBs have a fixed layout and can fill the entire screen (no white bars).
 
 ## Kobo
 Kobo devices support CBZ, so that's the default format. Use `--epub` to create a Kobo KEPUB.
