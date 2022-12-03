@@ -1,24 +1,21 @@
-# Main options
+# General
 
-## Modes
-
-**--compare**  **-c**  
-<ul>Calculate the filesize of each image format by converting a small sample of files in the archive, then displays a disk usage summary for each format. Safe as it does not save anything.</ul>
+### Modes
 
 **--assist**  **-a**  
-<ul>Same as <b>--compare</b>, except it then asks you which format to repack the archive with.</ul>
+<ul>Calculate the filesize of each image format by converting a small sample of pages, then asks you which format to repack the archive with.</ul>
 
 **--auto**  **-A**  
-<ul>Same as <b>--compare</b>, except it automatically picks the best/smallest format to repack the archive with.</ul> 
+<ul>Same as <b>--assist</b>, except it automatically picks the best/smallest format to repack the archive with.</ul> 
 
 <ul>Most of the time this will be a <a href="#note-about-webp">.webp</a>. If you wish to exclude this format, you can add <b>--nowebp</b>.</ul>
 
 **--join**  **-J**   *file1, file2 [, file3, file4, etc]*  
-<ul>Concatenate files. Append the contents of files to the leftmost file, in the order they appear.</ul>
+<ul>Concatenate files. Append the contents of n files to the leftmost file, in the order they appear.</ul>
 
-<ul><b>Note:</b> to ensure chapters are properly shown in the table of contents when converting to <b>--epub</b>, it is recommended to join all files at once (in a single command), instead of one at a time.</ul>
+<ul><b>Note:</b> to ensure chapters are properly shown in the table of contents when converting to <b>--epub</b>, it is recommended to join all desired files at once (in a single command), instead of doing it one at a time.</ul>
 
-## Reading/Writing
+### Reading/Writing
 
 **--nowrite**  **-nw**  
 <ul>Dry run. The repacked archive isn't saved at the end, making other options completely safe.</ul>
@@ -29,34 +26,9 @@
 **--noprev**  
 <ul>Ignore files previously repacked by this program. Recommended when using file pattern globbing (*), specially with <b>--join</b>.</ul>
 
-## Performance
+# Archive
 
-**--processes** *1 - 32*  
-default: Core count - 1 (close to 100% utilization)  
-<ul>Max number of processes to spawn. This will only improve performance if your CPU has cores to spare (it's not magic!).</ul>
-
-<ul><b>Warning:</b> May choke lower end systems, set this to 2 or 4 if you're experiencing high memory usage.</ul>
-
-**--sequential**  
-<ul>Disable multiprocessing altogether. Use this only if you're still experiencing memory issues, or for debugging.</ul>
-
-## Other
-
-**--verbose**  **-v**  
-<ul>More progress messages. Can be repeated (-vv) for debug output.</ul>
-
-**--silent**  **-s**  
-<ul>No progress messages.</ul>
-
-**--config**  
-<ul>Print current settings</ul>
-
-**--version**  
-<ul>Print current version and exit.</ul>
-
-# Archive options
-
-## Book format
+### Book format
 
 **--epub**  
 <ul>Save archive as EPUB.</ul>
@@ -70,14 +42,14 @@ default: Core count - 1 (close to 100% utilization)
 ~~**--unpack**~~ (TODO/Unimplemented)  
 <ul>Extract archive contents to a folder</ul>
 
-## Compression
+### Compression
 
 **--compress**  
 <ul>Attempt to further compress the archive after packing files. This will have a very negligible effect on file size, and is generally not recommended.</ul>
 
-# Image options
+# Images
 
-## Conversion
+### Conversion
 **--imgfmt** *format*  
 default: same as source  
 <ul>Format to convert images to. One of: <i>jpeg, png, webp</i> or <i>webpll</i> — png and webpll are <a href='https://en.wikipedia.org/wiki/Lossless_compression'>lossless</a>. Try <b>-c</b> to get an idea of how they compare, this will vary depending on the source format. Omitting this option will preserve the original format.</ul>
@@ -110,3 +82,30 @@ default: don't rescale
 
 **--color**
 <ul>Don't automatically convert images to grayscale when using --profile.</ul>
+
+# Other
+
+### Performance
+
+**--processes** *1 - 32*  
+default: Core count - 1 (close to 100% utilization)  
+<ul>Max number of processes to spawn. This will only improve performance if your CPU has cores to spare (it's not magic!).</ul>
+
+<ul><b>Warning:</b> May choke lower end systems, set this to 2 or 4 if you're experiencing high memory usage.</ul>
+
+**--sequential**  
+<ul>Disable multiprocessing altogether. Use this only if you're still experiencing memory issues, or for debugging.</ul>
+
+### Info
+
+**--verbose**  **-v**  
+<ul>More progress messages. Can be repeated (-vv) for debug output.</ul>
+
+**--silent**  **-s**  
+<ul>No progress messages.</ul>
+
+**--config**  
+<ul>Print current settings</ul>
+
+**--version**  
+<ul>Print current version and exit.</ul>
