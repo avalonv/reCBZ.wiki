@@ -1,5 +1,3 @@
-for all options, use **--help**, or check the wiki
-
 # Main options
 
 ## Modes
@@ -109,3 +107,6 @@ default: don't rescale
 
 **--bw**  
 <ul>Convert images to grayscale. Useful for e-Paper screens, reducing file size by another 10% to 20%. Provides no benefit to comics which only have a few coloured pages (manga).</ul>
+
+**--color**
+<ul>Don't automatically convert images to grayscale when using --profile.</ul>
