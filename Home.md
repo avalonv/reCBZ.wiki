@@ -99,7 +99,7 @@ default: Core count - 1 (close to 100% utilization)
 **--sequential**  
 <ul>Disable multiprocessing altogether. Use this only if you're still experiencing memory issues, or for debugging.</ul>
 
-### Info
+### Diagnostic info
 
 **--verbose**  **-v**  
 <ul>More progress messages. Can be repeated (-vv) for debug output.</ul>
