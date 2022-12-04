@@ -8,7 +8,7 @@
 **--auto**  **-A**  
 <ul>Same as <b>--assist</b>, except it automatically picks the best/smallest format to repack the archive with.</ul> 
 
-<ul>Most of the time this will be a <a href="#note-about-webp">.webp</a>. If you wish to exclude this format, you can add <b>--nowebp</b>.</ul>
+<ul>Most of the time this will be a <a href="https://github.com/avalonv/reCBZ#note-about-webp">.webp</a>. If you wish to exclude this format, you can add <b>--nowebp</b>.</ul>
 
 **--join**  **-J**   *file1, file2 [, file3, file4, etc]*  
 <ul>Concatenate files. Append the contents of n files to the leftmost file, in the order they appear.</ul>
@@ -55,6 +55,9 @@
 # Images
 
 ### Conversion
+**--nowebp**  
+<ul>Exclude WebP formats from <b>--assist<\b> and <b>--auto<\b>.</ul>
+
 **--imgfmt** *format*  
 default: same as source  
 <ul>Format to convert images to. One of: <i>jpeg, png, webp</i> or <i>webpll</i> — png and webpll are <a href='https://en.wikipedia.org/wiki/Lossless_compression'>lossless</a>. Try <b>-c</b> to get an idea of how they compare, this will vary depending on the source format. Omitting this option will preserve the original format.</ul>
