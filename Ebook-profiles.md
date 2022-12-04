@@ -21,7 +21,7 @@ Kobo devices also support CBZ, and if you prefer that format you can use **--cbz
 ## Kindle
 Kindle devices are much more restrictive with ebook formats.
 
-Amazon uses a bullshit proprietary format internally, so you can't directly sideload your comics via USB, you need to use the ["Send to Kindle" service](https://www.amazon.com/sendtokindle).
+Amazon uses a bullshit proprietary format internally, so you can't directly sideload EPUBs via USB, you need to use the ["Send to Kindle" service](https://www.amazon.com/sendtokindle), which has a 200MB limit.
 
 ### Models:
 
