@@ -37,7 +37,7 @@ Amazon uses a bullshit proprietary format internally, so you can't directly side
 
 - **KVO** - Kindle Voyage
 
-Kindle model numbers can be a bit cryptic, see this helpful [article](https://www.androidauthority.com/which-kindle-model-do-i-have-1073996/) if you can't figure out which model you have.
+Kindle model numbers can be a bit cryptic, see this [article](https://www.androidauthority.com/which-kindle-model-do-i-have-1073996/) if you can't figure out which model you have.
 
 If your device isn't listed here feel free to create an issue!
 
