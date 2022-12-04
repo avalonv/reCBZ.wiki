@@ -51,6 +51,6 @@ Create a CBZ optimized for a Kobo Forma:
 
     recbz --cbz -p KOF file.cbz
 
-Create a fixed-layout EPUB optimized for a 2022 Kindle Paperwhite:
+Create a fixed-layout EPUB optimized for a 2022 Kindle Paperwhite, while preserving color:
 
-    recbz -p PW5 file.cbz
+    recbz --color -p PW5 file.cbz
