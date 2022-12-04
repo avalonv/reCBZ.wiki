@@ -56,7 +56,7 @@
 
 ### Conversion
 **--nowebp**  
-<ul>Exclude WebP formats from <b>--assist<\b> and <b>--auto<\b>.</ul>
+<ul>Exclude WebP formats from <b>--assist</b> and <b>--auto</b>.</ul>
 
 **--imgfmt** *format*  
 default: same as source  
