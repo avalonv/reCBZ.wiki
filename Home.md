@@ -21,7 +21,10 @@
 <ul>Dry run. The repacked archive isn't saved at the end, making other options completely safe.</ul>
 
 **--overwrite**  **-O**  
-<ul>Overwrite original archive. Specifically, it will be converted to a valid .cbz structure, meaning that non-image files will be discarded. Make sure you understand what this means before using this.</ul>
+<ul>Overwrite original archive. Specifically, it will delete the original file, and the new one will be converted to a valid .cbz structure, meaning that non-image files will be discarded.</ul>
+
+**--force**  **-F**  
+<ul>Write even if some files can't be opened or are invalid.</ul>
 
 **--noprev**  
 <ul>Ignore files previously repacked by this program. Recommended when using file pattern globbing (*), specially with <b>--join</b>.</ul>
@@ -30,13 +33,16 @@
 
 ### Ebook profile
 **--profile**, **-p**  *PROF*
-<ul>See <a href='https://github.com/avalonv/reCBZ/wiki/Ebook-Profiles'>Ebook Profiles</a>. This is the recommended way of creating fixed-layout EPUBs, which you most likely want.</ul> 
+<ul>See <a href='https://github.com/avalonv/reCBZ/wiki/Ebook-Profiles'>Ebook Profiles</a>. This is the recommended way of creating fixed-layout EPUB/MOBI files, which you most likely want.</ul> 
 <ul>This will influence <b>--size</b>, and implies <b>--epub</b>. This can be overridden by explicitly setting <b>--cbz</b>.</ul>
 
 ### Output format
 
 **--epub**  
 <ul>Save archive as EPUB.</ul>
+
+**--mobi**
+<ul>Save archive as MOBI. Requires Kindlegen.</ul>
 
 **--zip**  
 <ul>Save archive as ZIP.</ul>
@@ -108,10 +114,10 @@ default: Core count - 1 (close to 100% utilization)
 <ul>More progress messages. Can be repeated (-vv) for debug output.</ul>
 
 **--silent**  **-s**  
-<ul>No progress messages.</ul>
+<ul>Disable progress messages.</ul>
 
 **--config**  
-<ul>Print current settings and exit.</ul>
+<ul>Print current settings and path to configuration file and exit.</ul>
 
 **--version**  
 <ul>Print current version and exit.</ul>
