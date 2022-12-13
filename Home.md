@@ -17,7 +17,7 @@
 
 ### Reading/Writing
 
-**--dry**  **-d*  
+**--dry**  **-d**  
 <ul>Dry run. The repacked archive isn't saved at the end, making other options completely safe.</ul>
 
 **--overwrite**  **-O**  
